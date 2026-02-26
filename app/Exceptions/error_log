@@ -1,0 +1,24 @@
+[21-Oct-2025 12:07:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/byyu/public_html/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Exceptions/Handler.php on line 9
+[22-Oct-2025 23:15:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/byyu/public_html/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Exceptions/Handler.php on line 9
+[24-Oct-2025 14:10:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/byyu/public_html/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Exceptions/Handler.php on line 9
+[24-Nov-2025 11:35:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/byyu/public_html/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Exceptions/Handler.php on line 9
+[26-Nov-2025 00:25:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/byyu/public_html/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Exceptions/Handler.php on line 9
+[29-Nov-2025 14:07:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Exceptions\Handler" not found in /home/byyu/public_html/app/Exceptions/Handler.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Exceptions/Handler.php on line 9

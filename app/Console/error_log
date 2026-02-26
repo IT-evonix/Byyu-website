@@ -1,0 +1,24 @@
+[22-Oct-2025 17:55:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/byyu/public_html/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Console/Kernel.php on line 8
+[23-Oct-2025 14:17:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/byyu/public_html/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Console/Kernel.php on line 8
+[24-Oct-2025 20:06:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/byyu/public_html/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Console/Kernel.php on line 8
+[26-Nov-2025 09:38:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/byyu/public_html/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Console/Kernel.php on line 8
+[27-Nov-2025 18:08:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/byyu/public_html/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Console/Kernel.php on line 8
+[29-Nov-2025 20:05:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Console\Kernel" not found in /home/byyu/public_html/app/Console/Kernel.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Console/Kernel.php on line 8

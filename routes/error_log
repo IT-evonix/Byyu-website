@@ -1,0 +1,16 @@
+[26-Nov-2025 02:27:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/byyu/public_html/routes/web.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/routes/web.php on line 24
+[26-Nov-2025 07:19:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Route" not found in /home/byyu/public_html/routes/api.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/routes/api.php on line 17
+[26-Nov-2025 11:35:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Artisan" not found in /home/byyu/public_html/routes/console.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/routes/console.php on line 17
+[26-Nov-2025 17:33:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\Facades\Broadcast" not found in /home/byyu/public_html/routes/channels.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/routes/channels.php on line 16

@@ -1,0 +1,32 @@
+[17-Oct-2025 07:45:12 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/byyu/public_html/resources/views/address/address-new.blade.php:160
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/resources/views/address/address-new.blade.php on line 160
+[21-Oct-2025 15:45:11 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/byyu/public_html/resources/views/address/address-new.blade.php:160
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/resources/views/address/address-new.blade.php on line 160
+[21-Oct-2025 21:42:08 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/byyu/public_html/resources/views/address/address-new.blade.php:160
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/resources/views/address/address-new.blade.php on line 160
+[23-Oct-2025 21:25:15 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/byyu/public_html/resources/views/address/address-new.blade.php:160
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/resources/views/address/address-new.blade.php on line 160
+[21-Nov-2025 07:11:19 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/byyu/public_html/resources/views/address/address-new.blade.php:160
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/resources/views/address/address-new.blade.php on line 160
+[25-Nov-2025 15:44:26 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/byyu/public_html/resources/views/address/address-new.blade.php:160
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/resources/views/address/address-new.blade.php on line 160
+[25-Nov-2025 21:45:55 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/byyu/public_html/resources/views/address/address-new.blade.php:160
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/resources/views/address/address-new.blade.php on line 160
+[30-Jan-2026 11:49:48 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/byyu/public_html/resources/views/address/address-new5125.blade.php:172
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/resources/views/address/address-new5125.blade.php on line 172

@@ -1,0 +1,176 @@
+[19-Oct-2025 12:18:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Middleware\ValidateSignature" not found in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php on line 7
+[19-Oct-2025 14:37:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[21-Oct-2025 13:10:59 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php on line 7
+[21-Oct-2025 15:17:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php on line 7
+[21-Oct-2025 17:42:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[21-Oct-2025 18:15:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php on line 7
+[21-Oct-2025 19:16:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/byyu/public_html/app/Http/Middleware/Authenticate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/Authenticate.php on line 8
+[21-Oct-2025 19:54:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php on line 8
+[22-Oct-2025 14:14:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[24-Oct-2025 13:00:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php on line 7
+[24-Oct-2025 14:10:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[25-Oct-2025 07:06:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php on line 7
+[25-Oct-2025 10:33:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php on line 7
+[25-Oct-2025 11:18:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[25-Oct-2025 11:47:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Middleware\ValidateSignature" not found in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php on line 7
+[25-Oct-2025 14:35:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/byyu/public_html/app/Http/Middleware/Authenticate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/Authenticate.php on line 8
+[25-Oct-2025 14:35:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[25-Oct-2025 15:20:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php on line 8
+[25-Oct-2025 21:17:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php on line 7
+[21-Nov-2025 11:59:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php on line 7
+[21-Nov-2025 13:21:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/byyu/public_html/app/Http/Middleware/Authenticate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/Authenticate.php on line 8
+[21-Nov-2025 16:39:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[21-Nov-2025 19:35:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php on line 8
+[21-Nov-2025 20:26:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Middleware\ValidateSignature" not found in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php on line 7
+[21-Nov-2025 22:05:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php on line 7
+[24-Nov-2025 12:08:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Middleware\ValidateSignature" not found in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php on line 7
+[24-Nov-2025 13:12:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php on line 7
+[24-Nov-2025 14:10:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[24-Nov-2025 15:16:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php on line 7
+[24-Nov-2025 15:16:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php on line 7
+[24-Nov-2025 17:07:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/byyu/public_html/app/Http/Middleware/Authenticate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/Authenticate.php on line 8
+[24-Nov-2025 17:16:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[24-Nov-2025 19:42:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php on line 8
+[27-Nov-2025 13:15:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php on line 7
+[27-Nov-2025 14:08:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[30-Nov-2025 07:13:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/EncryptCookies.php on line 7
+[30-Nov-2025 10:35:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrimStrings.php on line 7
+[30-Nov-2025 11:11:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[30-Nov-2025 11:14:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Routing\Middleware\ValidateSignature" not found in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/ValidateSignature.php on line 7
+[30-Nov-2025 14:53:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/byyu/public_html/app/Http/Middleware/Authenticate.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/Authenticate.php on line 8
+[30-Nov-2025 14:54:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[30-Nov-2025 15:57:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustProxies.php on line 8
+[30-Nov-2025 21:03:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/TrustHosts.php on line 7
+[30-Jan-2026 19:19:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/byyu/public_html/app/Http/Middleware/VerifyCsrfToken.php on line 7
